@@ -1,0 +1,1 @@
+https://travis-ci.org/rails/rails.svg?branch=master
